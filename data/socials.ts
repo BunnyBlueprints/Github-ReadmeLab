@@ -1,0 +1,167 @@
+export interface SocialPlatform {
+  id: string;
+  label: string;
+  placeholder: string;
+  baseUrl: string;
+  badgeUrl: string;
+  skillIconId?: string;
+}
+
+export const socialPlatforms: SocialPlatform[] = [
+  {
+    id: "x",
+    label: "X (Twitter)",
+    placeholder: "X Username",
+    baseUrl: "https://x.com/",
+    badgeUrl: "https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white",
+    skillIconId: "twitter",
+  },
+  {
+    id: "linkedin",
+    label: "LinkedIn",
+    placeholder: "LinkedIn Username",
+    baseUrl: "https://linkedin.com/in/",
+    badgeUrl: "https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white",
+    skillIconId: "linkedin",
+  },
+  {
+    id: "instagram",
+    label: "Instagram",
+    placeholder: "Instagram Username",
+    baseUrl: "https://instagram.com/",
+    badgeUrl: "https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white",
+    skillIconId: "instagram",
+  },
+  {
+    id: "youtube",
+    label: "YouTube",
+    placeholder: "YouTube Handle (without @)",
+    baseUrl: "https://youtube.com/@",
+    badgeUrl: "https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white",
+  },
+  {
+    id: "discord",
+    label: "Discord",
+    placeholder: "Discord Invite Code",
+    baseUrl: "https://discord.gg/",
+    badgeUrl: "https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white",
+    skillIconId: "discord",
+  },
+  {
+    id: "bluesky",
+    label: "Bluesky",
+    placeholder: "Bluesky Handle (without @)",
+    baseUrl: "https://bsky.app/profile/",
+    badgeUrl: "https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=%23FFFFFF",
+  },
+  {
+    id: "mastodon",
+    label: "Mastodon",
+    placeholder: "Mastodon Username (without @)",
+    baseUrl: "https://mastodon.social/@",
+    badgeUrl: "https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white",
+    skillIconId: "mastodon",
+  },
+  {
+    id: "medium",
+    label: "Medium",
+    placeholder: "Medium Username (without @)",
+    baseUrl: "https://medium.com/@",
+    badgeUrl: "https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white",
+  },
+  {
+    id: "devto",
+    label: "Dev.to",
+    placeholder: "Dev.to Username",
+    baseUrl: "https://dev.to/",
+    badgeUrl: "https://img.shields.io/badge/dev.to-0A0A0A?logo=devdotto&logoColor=white",
+    skillIconId: "devto",
+  },
+  {
+    id: "hashnode",
+    label: "Hashnode",
+    placeholder: "Hashnode Username (without @)",
+    baseUrl: "https://hashnode.com/@",
+    badgeUrl: "https://img.shields.io/badge/Hashnode-2962FF?logo=hashnode&logoColor=white",
+  },
+  {
+    id: "codepen",
+    label: "CodePen",
+    placeholder: "CodePen Username",
+    baseUrl: "https://codepen.io/",
+    badgeUrl: "https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white",
+    skillIconId: "codepen",
+  },
+  {
+    id: "stackoverflow",
+    label: "Stack Overflow",
+    placeholder: "StackOverflow User ID",
+    baseUrl: "https://stackoverflow.com/users/",
+    badgeUrl: "https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white",
+    skillIconId: "stackoverflow",
+  },
+  {
+    id: "behance",
+    label: "Behance",
+    placeholder: "Behance Username",
+    baseUrl: "https://behance.net/",
+    badgeUrl: "https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white",
+  },
+  {
+    id: "facebook",
+    label: "Facebook",
+    placeholder: "Facebook Username",
+    baseUrl: "https://facebook.com/",
+    badgeUrl: "https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white",
+  },
+  {
+    id: "reddit",
+    label: "Reddit",
+    placeholder: "Reddit Username",
+    baseUrl: "https://reddit.com/user/",
+    badgeUrl: "https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white",
+  },
+  {
+    id: "twitch",
+    label: "Twitch",
+    placeholder: "Twitch Username",
+    baseUrl: "https://twitch.tv/",
+    badgeUrl: "https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white",
+  },
+  {
+    id: "tiktok",
+    label: "TikTok",
+    placeholder: "TikTok Username (without @)",
+    baseUrl: "https://tiktok.com/@",
+    badgeUrl: "https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white",
+  },
+  {
+    id: "pinterest",
+    label: "Pinterest",
+    placeholder: "Pinterest Username",
+    baseUrl: "https://pinterest.com/",
+    badgeUrl: "https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white",
+  },
+  {
+    id: "quora",
+    label: "Quora",
+    placeholder: "Quora Username",
+    baseUrl: "https://quora.com/profile/",
+    badgeUrl: "https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white",
+  },
+  {
+    id: "portfolio",
+    label: "Portfolio / Website",
+    placeholder: "Full URL (https://...)",
+    baseUrl: "",
+    badgeUrl: "https://img.shields.io/badge/Portfolio-000000?logo=firefox&logoColor=#FF7139",
+  },
+  {
+    id: "email",
+    label: "Email",
+    placeholder: "you@example.com",
+    baseUrl: "mailto:",
+    badgeUrl: "https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white",
+    skillIconId: "gmail",
+  },
+];
