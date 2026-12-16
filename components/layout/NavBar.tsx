@@ -50,7 +50,7 @@ export default function NavBar() {
         )}
 
         <a
-          href="https://www.buymeacoffee.com"
+          href="https://buymeacoffee.com/bunnyblueprints"
           target="_blank"
           rel="noopener noreferrer"
           title="Support ReadmeLab to keep the server alive"

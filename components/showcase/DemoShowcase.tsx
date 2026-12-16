@@ -366,7 +366,7 @@ export default function DemoShowcase() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
               <a
-                href="https://www.buymeacoffee.com"
+                href="https://buymeacoffee.com/bunnyblueprints"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setSupportOpen(false)}
