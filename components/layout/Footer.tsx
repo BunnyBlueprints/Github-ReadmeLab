@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="w-full border-t border-zinc-800/80 mt-16 py-6 px-4 text-xs md:text-sm text-zinc-500">
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
         <p>
-          ReadmeLab — Open-Source GitHub Profile README Studio · No Authentication Required
+          ReadmeLab — GitHub Profile README Studio · Free to Use · No Authentication Required
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
@@ -23,7 +23,7 @@ export default function Footer() {
 
           <span className="inline-flex items-center gap-1.5 text-zinc-400">
             <Scale className="w-3.5 h-3.5 text-green-300" />
-            MIT License
+            All Rights Reserved
           </span>
 
           <a

@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/BunnyBlueprints/Github-ReadmeLab/blob/main/LICENSE">
-      <img src="https://img.shields.io/badge/License-MIT-86EFAC?style=for-the-badge" alt="MIT License" />
+      <img src="https://img.shields.io/badge/License-All_Rights_Reserved-86EFAC?style=for-the-badge" alt="All Rights Reserved" />
     </a>
     <img src="https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -105,6 +105,6 @@ This is a single full-stack Next.js app — no separate backend server or databa
 
 ## 📄 License & Attributions
 
-- **License**: Released under the [MIT License](./LICENSE).
+- **License**: **All Rights Reserved** — see [LICENSE](./LICENSE). The deployed website is free to use, but the source code may not be copied, modified, or redistributed without permission.
 - **GIFs**: Powered by [GIPHY](https://giphy.com).
 - **Author**: Developed by [BunnyBlueprints](https://github.com/BunnyBlueprints).
