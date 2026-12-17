@@ -13,6 +13,24 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
+  keywords: [
+    "GitHub Profile README Generator",
+    "GitHub README Maker",
+    "ReadmeLab",
+    "GitHub Profile Studio",
+    "GitHub Stats Card",
+    "GitHub Trophies",
+    "Markdown Generator",
+    "Developer Portfolio",
+  ],
+  authors: [{ name: "BunnyBlueprints", url: "https://github.com/BunnyBlueprints" }],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
   icons: {
     icon: "/logo.svg",
     apple: "/og-image.png",
@@ -48,6 +66,31 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="min-h-screen bg-zinc-950 text-green-200 antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "SoftwareApplication",
+              name: "ReadmeLab",
+              applicationCategory: "DeveloperApplication",
+              operatingSystem: "Web",
+              url: SITE_URL,
+              image: `${SITE_URL}/og-image.png`,
+              description: DESCRIPTION,
+              offers: {
+                "@type": "Offer",
+                price: "0",
+                priceCurrency: "USD",
+              },
+              author: {
+                "@type": "Organization",
+                name: "BunnyBlueprints",
+                url: "https://github.com/BunnyBlueprints",
+              },
+            }),
+          }}
+        />
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
           strategy="afterInteractive"
