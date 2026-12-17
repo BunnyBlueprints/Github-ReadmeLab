@@ -5,7 +5,7 @@ import "./globals.css";
 const GA_MEASUREMENT_ID = "G-08T3GPHGWF";
 
 const SITE_URL = "https://github-readmelab.vercel.app";
-const TITLE = "ReadmeLab : GitHub Profile README Studio";
+const TITLE = "ReadmeLab — Free GitHub Profile README Generator & Maker";
 const DESCRIPTION =
   "Craft your GitHub Profile README in minutes with auto-fetched profile details, local & online GIFs, multiple UI layouts per section, live GitHub demo showcase, and 1-click repo push.";
 

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { Github, Scale } from "lucide-react";
 
 export default function Footer() {
@@ -12,6 +13,12 @@ export default function Footer() {
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
+          <Link href="/templates" className="text-zinc-400 hover:text-green-200 transition text-xs">
+            Templates
+          </Link>
+          <Link href="/guide" className="text-zinc-400 hover:text-green-200 transition text-xs">
+            Guide
+          </Link>
           <a
             href="https://giphy.com"
             target="_blank"

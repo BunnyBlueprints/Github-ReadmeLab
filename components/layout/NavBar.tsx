@@ -1,18 +1,29 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { useProfileStore } from "@/lib/store";
 import { Coffee, RotateCcw, Sparkles } from "lucide-react";
 
 export default function NavBar() {
+  const router = useRouter();
+  const pathname = usePathname();
   const { currentStep, fetchedProfile, username, resetBuilder, resetAll } =
     useProfileStore();
+
+  function handleLogoClick() {
+    resetAll();
+    if (pathname !== "/") {
+      router.push("/");
+    }
+  }
 
   return (
     <header className="w-full max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 py-3 px-1 sm:px-2 md:px-4 border-b border-zinc-800/80 mb-4">
       <button
         type="button"
-        onClick={() => resetAll()}
+        onClick={handleLogoClick}
         className="flex items-center gap-2 text-left group focus:outline-none shrink-0"
       >
         <img src="/logo.svg" alt="ReadmeLab" className="w-8 h-8 sm:w-9 sm:h-9 rounded-lg" />
@@ -26,7 +37,30 @@ export default function NavBar() {
         </div>
       </button>
 
-      <div className="flex items-center gap-3 flex-wrap">
+      <div className="flex items-center gap-2.5 sm:gap-3 flex-wrap">
+        <nav className="flex items-center gap-3 text-xs md:text-sm font-medium mr-1">
+          <Link
+            href="/templates"
+            className={`transition ${
+              pathname === "/templates"
+                ? "text-green-300"
+                : "text-zinc-400 hover:text-green-200"
+            }`}
+          >
+            Templates
+          </Link>
+          <Link
+            href="/guide"
+            className={`transition ${
+              pathname === "/guide"
+                ? "text-green-300"
+                : "text-zinc-400 hover:text-green-200"
+            }`}
+          >
+            Guide
+          </Link>
+        </nav>
+
         {fetchedProfile && (
           <div className="flex items-center gap-2.5 bg-zinc-900/90 border border-zinc-700/80 rounded-full py-1 pl-1.5 pr-3.5 text-xs md:text-sm">
             <img
@@ -60,7 +94,7 @@ export default function NavBar() {
           <span className="whitespace-nowrap">Support</span>
         </a>
 
-        {currentStep > 0 && (
+        {currentStep > 0 && pathname === "/" && (
           <button
             type="button"
             onClick={() => resetBuilder()}
@@ -72,8 +106,8 @@ export default function NavBar() {
           </button>
         )}
 
-        {currentStep === 0 && (
-          <span className="hidden sm:flex items-center gap-1.5 text-xs text-zinc-400 bg-zinc-900 px-3 py-1.5 rounded-full border border-zinc-800">
+        {currentStep === 0 && pathname === "/" && (
+          <span className="hidden md:flex items-center gap-1.5 text-xs text-zinc-400 bg-zinc-900 px-3 py-1.5 rounded-full border border-zinc-800">
             <Sparkles className="w-3.5 h-3.5 text-green-300" />
             No Auth Required
           </span>
