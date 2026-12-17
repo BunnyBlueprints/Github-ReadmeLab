@@ -53,11 +53,11 @@ export default function NavBar() {
           href="https://buymeacoffee.com/bunnyblueprints"
           target="_blank"
           rel="noopener noreferrer"
-          title="Support ReadmeLab to keep the server alive"
+          title="Support ReadmeLab"
           className="flex items-center gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-amber-300 text-zinc-950 font-semibold text-xs md:text-sm hover:bg-amber-200 transition shadow-md shadow-amber-300/15"
         >
           <Coffee className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
-          <span className="whitespace-nowrap">Support · Keep Server Alive</span>
+          <span className="whitespace-nowrap">Support</span>
         </a>
 
         {currentStep > 0 && (
